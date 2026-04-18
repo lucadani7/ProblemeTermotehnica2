@@ -1,0 +1,22 @@
+# Python - foldere cu librarii si fisiere compilate
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook - fisiere temporare de checkpoint
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE-uri (PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Sistem de operare
+.DS_Store
+Thumbs.db
+
+# Fisiere de date mari sau log-uri (optional)
+*.log
